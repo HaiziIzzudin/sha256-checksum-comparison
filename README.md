@@ -10,7 +10,7 @@ Files:
 Quick start:
 
 ```bash
-python -m pip install -r requirements.txt
+pip install -r requirements.txt
 python main.py
 ```
 
